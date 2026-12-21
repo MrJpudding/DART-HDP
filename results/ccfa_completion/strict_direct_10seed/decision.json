@@ -1,0 +1,9 @@
+{
+  "dart_auc_pr_retains_dice": true,
+  "dart_auc_retains_dice": true,
+  "run_count": 2040,
+  "seed_count": 10,
+  "strict_dice_scores_complete": true,
+  "strict_direct_gate_passed": true,
+  "target_count": 68
+}

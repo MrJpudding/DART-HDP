@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Strict protocol-matched external HDP baselines over 68 targets and ten seeds. Every method shares the strict row-identifier split, the same product-line-excluded source pool, the same seeds, and the same metric computation as DART-HDP under the frozen deployment protocol in Sections~4 and~5. The comparator set is prespecified to cover feature transformation, statistical alignment, manifold/kernel alignment, heterogeneous matching, and target-only pseudo-label families. DART-HDP preserves the anchor hard-decision vector by construction, so BAcc and MCC are reported only as secondary diagnostics. Statistics: target-level seed averaging; two-sided Wilcoxon tests; 95\% percentile bootstrap over targets; Holm correction across methods per metric. Bracketed intervals are 95\% target-level bootstrap intervals for the DART-minus-baseline differences.}
+\label{tab:strict_external_baselines}
+\begin{tabular}{lccccccccccc}
+\toprule
+Method & AUC & AUC-PR & BAcc & MCC & $\Delta$AUC [CI] & $\Delta$AUC-PR [CI] & W/T/L & Holm-$p$ (AUC) & Holm-$p$ (AUC-PR) \\
+\midrule
+CLAMI & 0.7080 & 0.4858 & 0.6415 & 0.2173 & +0.0152 [0.0075, 0.0227] & +0.0281 [0.0174, 0.0387] & 53/0/15 & 0.0001 & <0.0001 \\
+CORAL-LR & 0.6161 & 0.4209 & 0.5872 & 0.1388 & +0.1071 [0.0855, 0.1292] & +0.0930 [0.0754, 0.1116] & 62/0/6 & <0.0001 & <0.0001 \\
+GFK-LR & 0.6176 & 0.4335 & 0.5909 & 0.1509 & +0.1055 [0.0792, 0.1332] & +0.0804 [0.0623, 0.1000] & 61/0/7 & <0.0001 & <0.0001 \\
+HDP-aligned-LR & 0.5967 & 0.4232 & 0.5833 & 0.1380 & +0.1265 [0.0948, 0.1600] & +0.0907 [0.0700, 0.1128] & 62/0/6 & <0.0001 & <0.0001 \\
+JDA-LR & 0.6748 & 0.4722 & 0.6219 & 0.2000 & +0.0484 [0.0355, 0.0617] & +0.0417 [0.0288, 0.0552] & 56/0/12 & <0.0001 & <0.0001 \\
+SA-LR & 0.6084 & 0.4232 & 0.5828 & 0.1314 & +0.1148 [0.0914, 0.1380] & +0.0907 [0.0728, 0.1087] & 61/0/7 & <0.0001 & <0.0001 \\
+TCA-LR & 0.6960 & 0.4909 & 0.6364 & 0.2276 & +0.0272 [0.0142, 0.0408] & +0.0230 [0.0114, 0.0351] & 45/0/23 & 0.0002 & 0.0024 \\
+\midrule
+DART-HDP & 0.7232 & 0.5139 & 0.6567 & 0.2476 & -- & -- & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table*}

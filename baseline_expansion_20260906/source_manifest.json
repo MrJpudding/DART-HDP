@@ -1,0 +1,27 @@
+[
+  {
+    "path": "C:\\Users\\11745\\Documents\\Codex\\2026-07-28\\outputs-project7-resume-prompt-md\\work\\tac_tbts_experiment\\fd_hdp_68_seed42_weighted\\fd_hdp_68_metrics.csv",
+    "sha256": "5cf8e24450a3079a4f01cd142a4f51430a1ec00afe111b7192fa717f7c8c754f",
+    "rows": 68
+  },
+  {
+    "path": "C:\\Users\\11745\\Documents\\Codex\\2026-07-28\\outputs-project7-resume-prompt-md\\work\\tac_tbts_experiment\\python_port_alignment_68target_v5_lowmem600\\mscpdp_python_port_minimal_metrics.csv",
+    "sha256": "af2c8b50aaa14a59c6ef0b1ab5e1945381967995435a63b8450f8ff066d8812f",
+    "rows": 340
+  },
+  {
+    "path": "C:\\Users\\11745\\Documents\\Codex\\2026-07-28\\outputs-project7-resume-prompt-md\\work\\tac_tbts_experiment\\python_port_68_seed42_accepted_ports\\mscpdp_python_port_minimal_metrics.csv",
+    "sha256": "f94432e3e53d597e42bfe0f76387a65707ac974f865b577379071660aecb7762",
+    "rows": 272
+  },
+  {
+    "path": "C:\\Users\\11745\\Documents\\Codex\\2026-07-28\\outputs-project7-resume-prompt-md\\work\\tac_tbts_experiment\\ctkcca_additional_port_full68\\ctkcca_additional_port_metrics.csv",
+    "sha256": "7dfdaf783146160f7c5f2add33f24e6bcb9ceb4314773b54d278556272b570bf",
+    "rows": 272
+  },
+  {
+    "path": "C:\\Users\\11745\\Documents\\Codex\\2026-07-28\\outputs-project7-resume-prompt-md\\work\\tac_tbts_experiment\\mjwdel_matlab_fixed_68_seed42\\mscpdp_10_method_comparison_metrics.csv",
+    "sha256": "8ca4a2181c2e179435853a332a63b49e2bed866251d2b51c6cdd2ef5c60a655f",
+    "rows": 68
+  }
+]

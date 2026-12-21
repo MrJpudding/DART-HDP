@@ -1,0 +1,36 @@
+{
+  "delta_auc": {
+    "losses": 26,
+    "mean": 0.005680657823090219,
+    "median": 0.00819197027250828,
+    "paired_rank_biserial": 0.34612105711849955,
+    "product_line_bootstrap_ci": [
+      -0.0005488375156982478,
+      0.013554312784779362
+    ],
+    "target_bootstrap_ci": [
+      -0.0010125495162076263,
+      0.011947405109721471
+    ],
+    "ties": 0,
+    "wilcoxon_p_two_sided": 0.01310866082308151,
+    "wins": 42
+  },
+  "delta_auc_pr": {
+    "losses": 21,
+    "mean": 0.013155832999243736,
+    "median": 0.01310321316933638,
+    "paired_rank_biserial": 0.39641943734015345,
+    "product_line_bootstrap_ci": [
+      0.004437958234584966,
+      0.03195638369472241
+    ],
+    "target_bootstrap_ci": [
+      0.0034897797764666797,
+      0.02290360002347052
+    ],
+    "ties": 0,
+    "wilcoxon_p_two_sided": 0.004492799881459806,
+    "wins": 47
+  }
+}

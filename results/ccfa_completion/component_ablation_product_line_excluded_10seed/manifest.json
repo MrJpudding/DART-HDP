@@ -1,0 +1,32 @@
+{
+  "seeds": [
+    11,
+    23,
+    37,
+    42,
+    53,
+    67,
+    79,
+    89,
+    101,
+    113
+  ],
+  "weight": 0.75,
+  "target_count": 68,
+  "method_count": 11,
+  "input_hashes": {
+    "11": "b4d67371ebf54f43bc6b9c9d2cd24e5e2728258e62d4a50fed4ba4c03461b88c",
+    "23": "9bca7b9c0178dcbf0d6505eba9cb08c391de553e73f1a5855abf039d75591d51",
+    "37": "8f2a199a2635045091fd3593e5b9588b7fb666e49d427f2ac7f4e55c40d760af",
+    "42": "314be1611f463ea48408a2fa3cda9f16607a2718127ec2ac03d0efce48c56f04",
+    "53": "e9b4c55827ade0487f5adea109ca373d3b48974c8f6efcf452f07092ef6e541f",
+    "67": "672f9a04db687ab454ed1b868ffa82e2be743ccc7133127ceb7cc8ca5ddfedd1",
+    "79": "735bfa33d534ee713892d234161a6e6660c13929d6b4766ef203b14a4098814d",
+    "89": "5559c6fa5bd8bb72726e652f2086d832ec66beb857c6cde28f89ed746fe64ad8",
+    "101": "a7e7e99bffe11a6d0324a3daa0d65945f0fc120136a54f4b7d184553929c59fa",
+    "113": "6355ce72ba2ecdfc2a275fa7d334f5d8a63c2f858fae0e736db4f26385d7d441"
+  },
+  "label_use": "labels are used only after reading stored score archives for evaluation",
+  "source_protocol": "all source releases from the target product line are excluded",
+  "scope": "high-level component diagnostic; no internal primitive ablation is claimed"
+}

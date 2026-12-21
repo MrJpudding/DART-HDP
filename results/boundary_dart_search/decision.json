@@ -1,0 +1,9 @@
+{
+  "confirmation_gate_passed": true,
+  "continue_to_full68_10seed": true,
+  "external_gate_passed": true,
+  "hard_prediction_invariance_by_construction": true,
+  "selected_candidate": "trust_half",
+  "selected_is_new": true,
+  "target_labels_used_by_score": false
+}

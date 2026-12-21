@@ -1,0 +1,11 @@
+{
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20260805,
+  "script_sha256": "c3e12709b44797699abbd7d4ae4fe21e779e7688455e08273751d110cc663e0a",
+  "seeds": [
+    42
+  ],
+  "source_selection_uses_target_labels": false,
+  "target_partition_uses_labels": false,
+  "weight": 0.75
+}

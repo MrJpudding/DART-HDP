@@ -1,0 +1,15 @@
+{
+  "loc_columns": {
+    "NASA": "LOC_TOTAL",
+    "PROMISE": "loc",
+    "SOFTLAB": "total_loc"
+  },
+  "nonpositive_or_missing_effort_policy": "replace with one LOC",
+  "prediction_sha256": "e258f9a48d619f8942370472105cb9f83d4b3727e78127d53469f660a1bbff44",
+  "seed_count": 10,
+  "strategies": [
+    "score",
+    "density"
+  ],
+  "target_count": 60
+}

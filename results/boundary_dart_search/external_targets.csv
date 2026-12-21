@@ -1,0 +1,16 @@
+target_group,target_dataset,candidate,delta_balanced_accuracy,delta_auc,delta_auc_pr,delta_mcc
+GHPR_GitHub_PR_file,GHPR_baseline_ck,trust_half,0.0,0.005107756465650909,0.0023487504323042863,0.0
+UBD_Bugcatchers_file,ArgoUML-0.26Beta,trust_half,0.0,-0.023719356841380757,-0.011754295757066342,0.0
+UBD_GitHub_class,BroadleafCommerce-broadleaf-3.0.10-GA,trust_half,0.0,0.008825770137023436,0.0411300218374131,0.0
+UBD_GitHub_class,Elasticsearch-0.90.11,trust_half,0.0,0.01642256547735671,0.022063912570245696,0.0
+UBD_GitHub_class,JUnit,trust_half,0.0,-0.013304775664260204,0.06200436332319618,0.0
+UBD_GitHub_class,Neo4j,trust_half,0.0,0.03583638510458699,0.0217621441108236,0.0
+UBD_GitHub_class,Netty,trust_half,0.0,0.028587881502805522,0.06969278566414998,0.0
+UBD_GitHub_class,antlr4-4.2,trust_half,0.0,0.0037018057081349754,0.16646194122156832,0.0
+UBD_GitHub_class,ceylon-ide-eclipse-1.1.0,trust_half,0.0,0.004871171711742839,0.054663217765736585,0.0
+UBD_GitHub_class,hazelcast-3.3-EA,trust_half,0.0,0.010475338568412696,0.04068103437954159,0.0
+UBD_GitHub_class,mapdb-mapdb-0.9.6,trust_half,0.0,0.029046650516332283,0.13032752582618298,0.0
+UBD_GitHub_class,mcMMO-1.4.06,trust_half,0.0,0.023053462474795106,0.048460871603274405,0.0
+UBD_GitHub_class,orientdb-1.6.2,trust_half,0.0,0.008755637032042306,0.023156476699179578,0.0
+UBD_GitHub_class,oryx,trust_half,0.0,0.008884533717487797,0.0402333602642004,0.0
+UBD_GitHub_class,titan-0.5.1,trust_half,0.0,0.026340605242671022,0.04184728103269606,0.0

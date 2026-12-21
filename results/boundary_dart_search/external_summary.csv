@@ -1,0 +1,2 @@
+scope,candidate,target_count,mean_delta_auc,mean_delta_auc_pr,nonnegative_auc_targets,nonnegative_auc_pr_targets,nonnegative_families_both
+external_15x10,trust_half,15,0.011525695410226773,0.050205292731563086,13,14,2

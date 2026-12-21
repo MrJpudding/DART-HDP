@@ -1,0 +1,18 @@
+{
+  "criterion_1_auc_positive": true,
+  "criterion_2_auc_pr_positive": true,
+  "criterion_3_prediction_invariance": true,
+  "criterion_4_complete_coverage": true,
+  "device": "cuda",
+  "hard_metric_max_error": 0.0,
+  "mean_delta_auc": 0.0013045248852208114,
+  "mean_delta_auc_pr": 0.0012085234549885373,
+  "prediction_vectors_equal": true,
+  "runtime_target_label_guard": true,
+  "seed": 42,
+  "selected_weight": 0.75,
+  "source_selection_uses_target_labels": false,
+  "strict_pilot_gate_passed": true,
+  "target_count": 68,
+  "target_partition_uses_labels": false
+}

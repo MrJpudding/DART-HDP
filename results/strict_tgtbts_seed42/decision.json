@@ -1,0 +1,21 @@
+{
+  "criterion_1_auc_positive": false,
+  "criterion_2_auc_pr_positive": false,
+  "criterion_3_prediction_invariance": true,
+  "criterion_4_complete_coverage": true,
+  "hard_metric_max_error": 0.0,
+  "mean_delta_auc": -0.0033934019818936075,
+  "mean_delta_auc_pr": -0.005792743591006916,
+  "nonnegative_auc_pr_targets": 32,
+  "nonnegative_auc_targets": 34,
+  "prediction_vectors_equal": true,
+  "run_count": 68,
+  "seeds": [
+    42
+  ],
+  "selected_weight": 0.75,
+  "source_selection_uses_target_labels": false,
+  "strict_pilot_gate_passed": false,
+  "target_count": 68,
+  "target_partition_uses_labels": false
+}

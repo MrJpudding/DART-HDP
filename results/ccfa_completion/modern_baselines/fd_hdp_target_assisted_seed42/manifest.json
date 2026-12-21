@@ -1,0 +1,12 @@
+{
+    "copied_at":  "2026-08-05T20:37:30.1096234+08:00",
+    "source_directory":  "C:\\Users\\11745\\Documents\\Codex\\2026-07-28\\outputs-project7-resume-prompt-md\\work\\tac_tbts_experiment\\fd_hdp_68_seed42_weighted",
+    "protocol":  "target-label-assisted seed 42; descriptive only",
+    "target_count":  68,
+    "files":  {
+                  "FD_HDP_68_REPORT.md":  "a95f7b01f9336e8cda5dd559602188ec3c162f864727bc579df5301e3da07810",
+                  "FD_HDP_ADDED_BASELINE_STATUS.md":  "3e87ed9da1df17ff576e5de5e922c0af413186034bad9cf6ef9db3229fd8b86e",
+                  "fd_hdp_68_summary.csv":  "cc182520fe606e11075477bfe45a065785c1e990072533082f13c25c02d9b17f",
+                  "fd_hdp_68_metrics.csv":  "5cf8e24450a3079a4f01cd142a4f51430a1ec00afe111b7192fa717f7c8c754f"
+              }
+}

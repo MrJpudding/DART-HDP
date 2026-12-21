@@ -1,0 +1,37 @@
+{
+  "baseline_implementations": "project7/scripts/unified_transfer_baseline_comparison.py (same local ports as 20-method archive)",
+  "fixed_selected_sources": true,
+  "methods": [
+    "TCA-LR",
+    "CORAL-LR",
+    "GFK-LR",
+    "SA-LR",
+    "JDA-LR",
+    "HDP-aligned-LR",
+    "CLAMI"
+  ],
+  "params": {
+    "da_iterations": 5,
+    "da_reg": 1.0,
+    "pca_variance": 0.95,
+    "shrinkage": 0.001
+  },
+  "run_count": 4760,
+  "runner_sha256": "23c3718c8ecada493f1fbb989bebd976e558966e6fe55fec2471d5c8dea1186c",
+  "seeds": [
+    11,
+    23,
+    37,
+    42,
+    53,
+    67,
+    79,
+    89,
+    101,
+    113
+  ],
+  "selected_sources_hash": "df0861ee694d3456fa51723f5d32b749f972aa7451e641037416aac0a1c31485",
+  "smoke": false,
+  "strict_input_hash": "b4d67371ebf54f43bc6b9c9d2cd24e5e2728258e62d4a50fed4ba4c03461b88c",
+  "target_count": 68
+}

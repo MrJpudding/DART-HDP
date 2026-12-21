@@ -1,0 +1,37 @@
+{
+  "development_targets_excluded": true,
+  "hard_metric_max_error": 0.0,
+  "integrity_passed": true,
+  "labels_joined_after_scores": true,
+  "panel": "confirmation_35",
+  "prediction_vectors_equal": true,
+  "run_count": 350,
+  "same_product_line_sources_excluded": true,
+  "script_hashes": {
+    "101": "e74af9d2cb4f4c39923a0a1f5b4f000198d0e8dd0b6d6c9ba01ae2ba005c6944",
+    "11": "e74af9d2cb4f4c39923a0a1f5b4f000198d0e8dd0b6d6c9ba01ae2ba005c6944",
+    "113": "e74af9d2cb4f4c39923a0a1f5b4f000198d0e8dd0b6d6c9ba01ae2ba005c6944",
+    "23": "e74af9d2cb4f4c39923a0a1f5b4f000198d0e8dd0b6d6c9ba01ae2ba005c6944",
+    "37": "e74af9d2cb4f4c39923a0a1f5b4f000198d0e8dd0b6d6c9ba01ae2ba005c6944",
+    "42": "e74af9d2cb4f4c39923a0a1f5b4f000198d0e8dd0b6d6c9ba01ae2ba005c6944",
+    "53": "e74af9d2cb4f4c39923a0a1f5b4f000198d0e8dd0b6d6c9ba01ae2ba005c6944",
+    "67": "e74af9d2cb4f4c39923a0a1f5b4f000198d0e8dd0b6d6c9ba01ae2ba005c6944",
+    "79": "e74af9d2cb4f4c39923a0a1f5b4f000198d0e8dd0b6d6c9ba01ae2ba005c6944",
+    "89": "e74af9d2cb4f4c39923a0a1f5b4f000198d0e8dd0b6d6c9ba01ae2ba005c6944"
+  },
+  "seed_count": 10,
+  "seeds": [
+    11,
+    23,
+    37,
+    42,
+    53,
+    67,
+    79,
+    89,
+    101,
+    113
+  ],
+  "target_count": 35,
+  "target_labels_used_by_scores": false
+}

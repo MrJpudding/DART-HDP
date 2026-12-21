@@ -1,0 +1,94 @@
+{
+  "confirmation_35": {
+    "anchor_auc": 0.6911073332222782,
+    "anchor_auc_pr": 0.4903851745773225,
+    "dart_auc": 0.6967065884994137,
+    "dart_auc_pr": 0.49921528492993567,
+    "delta_auc": {
+      "losses": 14,
+      "mean": 0.005599255277135532,
+      "median": 0.005900347985241,
+      "paired_rank_biserial": 0.30793650793650795,
+      "product_line_bootstrap_ci": [
+        -0.002091436963326909,
+        0.013778356227571871
+      ],
+      "target_bootstrap_ci": [
+        -0.002760197187053599,
+        0.013861499034653106
+      ],
+      "ties": 0,
+      "wilcoxon_p_two_sided": 0.11478191410424188,
+      "wins": 21
+    },
+    "delta_auc_pr": {
+      "losses": 10,
+      "mean": 0.008830110352613217,
+      "median": 0.008846705427194,
+      "paired_rank_biserial": 0.4222222222222222,
+      "product_line_bootstrap_ci": [
+        -0.005187854206672755,
+        0.01931836381180058
+      ],
+      "target_bootstrap_ci": [
+        -0.0033022475242413672,
+        0.020051749183043047
+      ],
+      "ties": 0,
+      "wilcoxon_p_two_sided": 0.02872607356403023,
+      "wins": 25
+    },
+    "mean_captured_auc_gain": 0.005599255277135532,
+    "mean_safe_opportunity": 0.18287961311599643,
+    "median_target_captured_fraction": 0.0218998806189508,
+    "opportunity_weighted_captured_fraction": 0.030617164930155722,
+    "product_lines": 12,
+    "targets": 35
+  },
+  "development_33": {
+    "anchor_auc": 0.744942210683607,
+    "anchor_auc_pr": 0.5086755660394641,
+    "dart_auc": 0.751259715213793,
+    "dart_auc_pr": 0.5294925000142066,
+    "delta_auc": {
+      "losses": 11,
+      "mean": 0.006317504530185904,
+      "median": 0.0083013448643574,
+      "paired_rank_biserial": 0.3582887700534759,
+      "product_line_bootstrap_ci": [
+        -4.4074602936511494e-05,
+        0.014085888833796485
+      ],
+      "target_bootstrap_ci": [
+        -0.0010968309382465803,
+        0.013403453301803304
+      ],
+      "ties": 0,
+      "wilcoxon_p_two_sided": 0.0737137661781162,
+      "wins": 22
+    },
+    "delta_auc_pr": {
+      "losses": 9,
+      "mean": 0.02081693397474244,
+      "median": 0.0159168082460493,
+      "paired_rank_biserial": 0.5828877005347594,
+      "product_line_bootstrap_ci": [
+        0.006075642012839636,
+        0.034320814364677106
+      ],
+      "target_bootstrap_ci": [
+        0.00715879816508902,
+        0.0348633900678488
+      ],
+      "ties": 0,
+      "wilcoxon_p_two_sided": 0.0027295206673443317,
+      "wins": 24
+    },
+    "mean_captured_auc_gain": 0.006317504530185904,
+    "mean_safe_opportunity": 0.1551786220314533,
+    "median_target_captured_fraction": 0.0160782627484404,
+    "opportunity_weighted_captured_fraction": 0.04071117817314683,
+    "product_lines": 32,
+    "targets": 33
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "target_level_bootstrap_iterations": 5000,
+  "bootstrap_seed": 4206,
+  "wilcoxon_note": "Exploratory paired target-level test; only one seed was run.",
+  "target_count": 68
+}

@@ -1,0 +1,26 @@
+{
+  "criterion_1_auc": true,
+  "criterion_2_auc_pr": true,
+  "criterion_3_auc_breadth": true,
+  "criterion_4_auc_pr_breadth": true,
+  "criterion_5_family_breadth": true,
+  "criterion_6_hard_invariance": true,
+  "criterion_7_statistics": true,
+  "criterion_8_integrity": true,
+  "full68_10seed_gate_passed": true,
+  "hard_metric_max_error": 0.0,
+  "mean_delta_auc": 0.007316535900754472,
+  "mean_delta_auc_pr": 0.016218477341318233,
+  "nonnegative_auc_pr_targets": 48,
+  "nonnegative_auc_targets": 49,
+  "nonnegative_families_both_metrics": 4,
+  "official_anchor_max_error": {
+    "auc": 0.00011358473421174686,
+    "auc_pr": 9.786981582293741e-05,
+    "balanced_accuracy": 1.1102230246251565e-16,
+    "mcc": 9.71445146547012e-17
+  },
+  "prediction_vectors_equal": true,
+  "selected_weight": 0.75,
+  "target_labels_used_by_dart_score": false
+}

@@ -1,0 +1,27 @@
+{
+  "all_dart_partitions_preserved": true,
+  "anchor": "PTT-Consensus = 0.5 positive_tail_q60_wlr + 0.5 positive_tail_q65_wlr",
+  "cpdp_methods": [
+    "eCPDP_py_port"
+  ],
+  "dart_script_sha256": "2d43c2541c50fd456cf137103814af46ed6b4ea3dc079dcd5cff92588342b73e",
+  "dart_weight": 0.75,
+  "protocol": "CPDP with an unlabeled target partition; target labels used only after scores are fixed",
+  "seeds": [
+    11,
+    23,
+    37,
+    42,
+    53,
+    67,
+    79,
+    89,
+    101,
+    113
+  ],
+  "source_script_sha256": "6953011f9570a841c9c93e1d49da62d65b7ddd5884e4f062bbacdd7b8e853152",
+  "target_count": 68,
+  "target_labels_used_for_scores": false,
+  "target_labels_used_for_split": false,
+  "top_k": 3
+}

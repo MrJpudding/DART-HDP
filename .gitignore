@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv-cuda/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Logs & temporary files
+*.log
+pid.txt
+tmp/
+.DS_Store
+Thumbs.db

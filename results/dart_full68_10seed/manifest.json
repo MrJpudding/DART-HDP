@@ -1,0 +1,34 @@
+{
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20260805,
+  "branch_sha256": "154df5dd2f25d3dec85f4df4216e652ebfac1fb6f0f7bb2beea25f297fb50182",
+  "evidence_sha256": {
+    "101": "fba2dcc124f4a10b65c14da8171d2badf089951344c04be75ff0b40bc1cae64c",
+    "11": "b895a09a6afb5538f076c8bcec35152f2b8a19be6808491bd5a2512794e0b98c",
+    "113": "ebde8c6bd09f565fd25da59379c22b982a8beaf2e75e44be0e9bf6f0614418bb",
+    "23": "44e59d440613ca1040dffe48adabcd53a846618add2fc73d98984c7fc5f3f0fe",
+    "37": "3d1ffad95ec2c984dbb6c9201f39f477f8888a4bf6338914680695dc91110ad8",
+    "42": "b36b13a54bb5f497b406c85a4fc995cc92c33df3a1cdb300d910b13f49d5f9e2",
+    "53": "121278c38fb2611245f0275483702f69943256e40a3bc4e0fdca915bfe7d1540",
+    "67": "6a85097c0055113a6c929b1b70e96f6104b00f9da13528e701ff48000b5615e1",
+    "79": "f123c364897bd949eaed90568765dd6e7e1358240063bf68240ddf98feeab938",
+    "89": "f9f90afdcdb33e535a4b0a82be2ed0a67ad7b82908bc22e890cd6fd0d3e8cbf8"
+  },
+  "official_sha256": "327e379e898ee603868c74f4f485289ccd17c205221db64b84f03c5d5a2f3115",
+  "run_count": 680,
+  "run_features_sha256": "0210634ea20fef28e0d1271758fcd278293b56202c284e28d84a609fc1938fc5",
+  "seeds": [
+    11,
+    23,
+    37,
+    42,
+    53,
+    67,
+    79,
+    89,
+    101,
+    113
+  ],
+  "target_count": 68,
+  "weight": 0.75
+}

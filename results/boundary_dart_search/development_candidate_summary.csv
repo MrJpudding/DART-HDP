@@ -1,0 +1,8 @@
+scope,candidate,target_count,mean_delta_auc,mean_delta_auc_pr,nonnegative_auc_targets,nonnegative_auc_pr_targets,nonnegative_families_both
+development_33,fixed,33,0.014025261920090093,0.022551889317568782,20,24,3
+development_33,boundary_sqrt,33,0.009230990919055559,0.01136650530667089,22,26,5
+development_33,boundary_linear,33,0.0068959856012877204,0.009413424396820465,23,21,4
+development_33,boundary_square,33,0.004797364014524252,0.0045325040288892605,25,22,3
+development_33,trust_half,33,0.014353138181722128,0.023385304765096728,21,24,3
+development_33,boundary_linear_trust_half,33,0.006827394822380713,0.007270331066998444,23,22,4
+development_33,trust_quarter,33,0.009749421263555064,0.008956011840547201,21,24,3

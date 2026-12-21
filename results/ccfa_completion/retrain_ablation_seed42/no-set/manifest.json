@@ -1,0 +1,14 @@
+{
+  "ablation": "no-set",
+  "device": "cuda",
+  "module_count": 29122,
+  "processed_sha256_sample": "776645ff7e75fa842ee18f375b7939f65f173bdfed4ef8160b390bc4fcff6276",
+  "runtime_target_label_guard": true,
+  "script_sha256": "ed9c6e941067fcb688220bb9b6de5793be2c37fe7e454facbcb4c1696f8cd009",
+  "seed": 42,
+  "source_selection_uses_target_labels": false,
+  "target_count": 68,
+  "target_partition_uses_labels": false,
+  "torch_version": "2.1.0+cu121",
+  "weight": 0.75
+}

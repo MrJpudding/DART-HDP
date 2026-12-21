@@ -1,0 +1,10 @@
+{
+  "mean_delta_auc_positive": true,
+  "mean_delta_auc_pr_positive": true,
+  "prediction_invariance": true,
+  "product_line_auc_pr_ci_positive": true,
+  "run_count": 680,
+  "seed_count": 10,
+  "strict_scale_gate_passed": true,
+  "target_count": 68
+}

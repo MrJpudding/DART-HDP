@@ -1,0 +1,12 @@
+{
+  "criterion_1_hard_invariance": true,
+  "criterion_2_anchor_auc_positive": true,
+  "criterion_2_anchor_auc_pr_positive": true,
+  "criterion_3_dice_auc_pr_retention": true,
+  "criterion_3_dice_auc_retention": true,
+  "criterion_4_simple_combined_gain": true,
+  "dart_minus_dice_auc": 0.0003147029660809375,
+  "dart_minus_dice_auc_pr": 0.002711890778249182,
+  "direct_baseline_gate_passed": true,
+  "direct_gain_auc_plus_auc_pr_vs_w050": 0.0038885460667945626
+}

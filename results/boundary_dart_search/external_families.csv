@@ -1,0 +1,4 @@
+scope,candidate,target_group,mean_delta_auc,mean_delta_auc_pr
+external_15x10,trust_half,GHPR_GitHub_PR_file,0.005107756465650909,0.0023487504323042863
+external_15x10,trust_half,UBD_Bugcatchers_file,-0.023719356841380757,-0.011754295757066342
+external_15x10,trust_half,UBD_GitHub_class,0.014730540886856268,0.0586526874075545
